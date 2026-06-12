@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+
+# model weights
+*.pth
+*.pt
+
+# training outputs
+runs/
+runs_kfold/
+runs_hard_kfold/
+training_reports/
+
+# analysis
+analysis_fold_*/
+analysis_*/
+
+# images
+*.png
+*.jpg
+*.jpeg
+
+# vscode
+.vscode/
+
+# python env
+venv/
+.env/

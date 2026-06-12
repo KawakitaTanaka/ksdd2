@@ -1,0 +1,4 @@
+mAP50=0.7810
+mAP50-95=0.4369
+Best_F1=0.8276 at conf=0.75
+CM(image-level) TP=92, FP=4, FN=18, TN=890

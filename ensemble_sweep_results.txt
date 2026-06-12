@@ -1,0 +1,4 @@
+skip=0.7, final=0.7, wbf_iou=0.3, eval_iou=0.25, TP=95, FP=15, FN=24, P=0.8636, R=0.7983, F1=0.8297
+
+BEST:
+{'tp': 95, 'fp': 15, 'fn': 24, 'precision': 0.8636363636363636, 'recall': 0.7983193277310925, 'f1': 0.8296943231441049, 'skip_box_thr': 0.7, 'wbf_iou_thr': 0.3, 'final_score_thr': 0.7, 'eval_iou_thr': 0.25}
